@@ -1,0 +1,17 @@
+{
+  "name": "tiny-url-percent",
+  "version": "0.1.0",
+  "description": "Percent-encodes URL path, query, and fragment segments with the correct reserved characters.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
