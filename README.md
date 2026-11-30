@@ -29,3 +29,10 @@ The encoder works on Unicode code points, not UTF-16 code units. A surrogate pai
 - `encodeFragment(component: string): string` — percent-encodes a fragment segment, preserving `!$&'()*+,;=:@/?`.
 
 All functions leave unreserved characters (`A-Za-z0-9-._~`) untouched and encode everything else as UTF-8 percent escapes.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
